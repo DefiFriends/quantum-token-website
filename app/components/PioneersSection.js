@@ -58,37 +58,38 @@ export default function PioneersSection() {
   ]
 
   const leaderboardSample = [
-    { rank: 1, name: "BIG LESI", points: 122850, contributions: 32},
+    { rank: 1, name: "BIG LESI", points: 133600, contributions: 33},
     { rank: 2, name: "Crypt The Great", points: 80150, contributions: 11 },
     { rank: 3, name: "Silver", points: 61250, contributions: 9 },
     { rank: 4, name: "Smallriri", points: 57050, contributions: 5 },
     { rank: 5, name: "Adex_014", points: 33800, contributions: 21 },
-    { rank: 6, name: "Sagitta", points: 26300, contributions: 11 },
+    { rank: 6, name: "Sagitta", points: 31050, contributions: 12 },
     { rank: 7, name: "Radiant", points: 25500, contributions: 4 },
-    { rank: 8, name: "Jenn_w3", points: 18450, contributions: 7 },
+    { rank: 8, name: "Jenn_w3", points: 19300, contributions: 8 },
     { rank: 9, name: "Kimmy", points: 18400, contributions: 6 },
-    { rank: 10, name: "Dynamite", points: 16150, contributions: 10 },
+    { rank: 10, name: "Dynamite", points: 17700, contributions: 11 },
     { rank: 11, name: "Malpsin", points: 10100, contributions: 2 },
     { rank: 12, name: "@Michealisreal", points: 8150, contributions: 5 },
     { rank: 13, name: "Veektoriea", points: 8000, contributions: 2 },
     { rank: 14, name: "M Ï K E", points: 7700, contributions: 4 },
-    { rank: 15, name: "JudgmentSheep", points: 4900, contributions: 7 },
-    { rank: 16, name: "Joachim", points: 3000, contributions: 3 },
-    { rank: 17, name: "Fave2235", points: 2950, contributions: 1 },
-    { rank: 18, name: "Aysmooth_bjorn", points: 2700, contributions: 2 },
-    { rank: 19, name: "Seraph", points: 2550, contributions: 1 },
-    { rank: 20, name: "slimchief7", points: 2300, contributions: 1 },
-    { rank: 21, name: "@alphanexus001", points: 2000, contributions: 2 },
-    { rank: 22, name: "Kingstanny", points: 1850, contributions: 1 },
-    { rank: 23, name: "Web3lord", points: 1500, contributions: 1 },
-    { rank: 24, name: "Nifemi", points: 1400, contributions: 1 },
-    { rank: 25, name: "Carcal", points: 1250, contributions: 1 },
-    { rank: 26, name: "Clever", points: 11500, contributions: 1 },
+    { rank: 15, name: "Willi Jay", points: 6500, contributions: 1 },
+    { rank: 16, name: "JudgmentSheep", points: 4900, contributions: 7 },
+    { rank: 17, name: "Joachim", points: 3000, contributions: 3 },
+    { rank: 18, name: "Fave2235", points: 2950, contributions: 1 },
+    { rank: 19, name: "Aysmooth_bjorn", points: 2700, contributions: 2 },
+    { rank: 20, name: "Seraph", points: 2550, contributions: 1 },
+    { rank: 21, name: "slimchief7", points: 2300, contributions: 1 },
+    { rank: 22, name: "@alphanexus001", points: 2000, contributions: 2 },
+    { rank: 23, name: "Kingstanny", points: 3350, contributions: 2 },
+    { rank: 24, name: "Web3lord", points: 1500, contributions: 1 },
+    { rank: 25, name: "Nifemi", points: 1400, contributions: 1 },
+    { rank: 26, name: "Carcal", points: 1250, contributions: 1 },
+    { rank: 27, name: "Clever", points: 11500, contributions: 1 },
     { rank: 27, name: "flacko_crypt", points: 1000, contributions: 1 },
     { rank: 27, name: "Atomicwhale", points: 1000, contributions: 1 },
     { rank: 27, name: "Darkrum", points: 1000, contributions: 1 },
     { rank: 27, name: "Remifreds", points: 1000, contributions: 1 },
-    { rank: 31, name: "OG", points: 700, contributions: 1 }
+    { rank: 32, name: "OG", points: 700, contributions: 1 }
   ]
 
   return (
@@ -135,8 +136,8 @@ export default function PioneersSection() {
           >
             {[
               { label: "Total Allocation", value: "2.1B QTM", icon: "💎" },
-              { label: "Active Pioneers", value: "31", icon: "👥" },
-              { label: "Total Points", value: "524250", icon: "⭐" },
+              { label: "Active Pioneers", value: "32", icon: "👥" },
+              { label: "Total Points", value: "550200", icon: "⭐" },
               { label: "Time Left", value: "Q4 2026", icon: "⏰" }
             ].map((stat, index) => (
               <motion.div
