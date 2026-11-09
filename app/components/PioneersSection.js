@@ -65,7 +65,7 @@ export default function PioneersSection() {
     { rank: 5, name: "Adex_014", points: 33800, contributions: 21 },
     { rank: 6, name: "Sagitta", points: 31050, contributions: 12 },
     { rank: 7, name: "Radiant", points: 25500, contributions: 4 },
-    { rank: 8, name: "Jenn_w3", points: 19300, contributions: 8 },
+    { rank: 8, name: "Jenn_w3", points: 20100, contributions: 8 },
     { rank: 9, name: "Kimmy", points: 18400, contributions: 6 },
     { rank: 10, name: "Dynamite", points: 17700, contributions: 11 },
     { rank: 11, name: "Malpsin", points: 10100, contributions: 2 },
@@ -137,7 +137,7 @@ export default function PioneersSection() {
             {[
               { label: "Total Allocation", value: "2.1B QTM", icon: "💎" },
               { label: "Active Pioneers", value: "32", icon: "👥" },
-              { label: "Total Points", value: "550200", icon: "⭐" },
+              { label: "Total Points", value: "551000", icon: "⭐" },
               { label: "Time Left", value: "Q4 2026", icon: "⏰" }
             ].map((stat, index) => (
               <motion.div
