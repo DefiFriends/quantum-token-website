@@ -58,12 +58,12 @@ export default function PioneersSection() {
   ]
 
   const leaderboardSample = [
-    { rank: 1, name: "BIG LESI", points: 133600, contributions: 33},
+    { rank: 1, name: "BIG LESI", points: 136650, contributions: 34},
     { rank: 2, name: "Crypt The Great", points: 80150, contributions: 11 },
     { rank: 3, name: "Silver", points: 61250, contributions: 9 },
     { rank: 4, name: "Smallriri", points: 57050, contributions: 5 },
     { rank: 5, name: "Adex_014", points: 33800, contributions: 21 },
-    { rank: 6, name: "Sagitta", points: 31050, contributions: 12 },
+    { rank: 6, name: "Sagitta", points: 32050, contributions: 13 },
     { rank: 7, name: "Radiant", points: 25500, contributions: 4 },
     { rank: 8, name: "Jenn_w3", points: 20600, contributions: 9 },
     { rank: 9, name: "Kimmy", points: 18400, contributions: 6 },
@@ -73,7 +73,7 @@ export default function PioneersSection() {
     { rank: 13, name: "@Michealisreal", points: 8150, contributions: 5 },
     { rank: 14, name: "Veektoriea", points: 8000, contributions: 2 },
     { rank: 15, name: "M Ï K E", points: 7700, contributions: 4 },
-    { rank: 16, name: "Kingstanny", points: 5400, contributions: 3 },
+    { rank: 16, name: "Kingstanny", points: 7150, contributions: 4 },
     { rank: 17, name: "JudgmentSheep", points: 4900, contributions: 7 },
     { rank: 18, name: "Joachim", points: 3000, contributions: 3 },
     { rank: 19, name: "Fave2235", points: 2950, contributions: 1 },
@@ -137,7 +137,7 @@ export default function PioneersSection() {
             {[
               { label: "Total Allocation", value: "2.1B QTM", icon: "💎" },
               { label: "Active Pioneers", value: "32", icon: "👥" },
-              { label: "Total Points", value: "560600", icon: "⭐" },
+              { label: "Total Points", value: "566400", icon: "⭐" },
               { label: "Time Left", value: "Q4 2026", icon: "⏰" }
             ].map((stat, index) => (
               <motion.div
