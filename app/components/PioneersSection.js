@@ -62,7 +62,7 @@ export default function PioneersSection() {
     { rank: 2, name: "Crypt The Great", points: 80150, contributions: 11 },
     { rank: 3, name: "Silver", points: 61250, contributions: 9 },
     { rank: 4, name: "Smallriri", points: 57050, contributions: 5 },
-    { rank: 5, name: "Sagitta", points: 36500, contributions: 14 },
+    { rank: 5, name: "Sagitta", points: 36500, contributions: 15 },
     { rank: 6, name: "Adex_014", points: 33800, contributions: 21 },
     { rank: 7, name: "Radiant", points: 25500, contributions: 4 },
     { rank: 8, name: "Jenn_w3", points: 20600, contributions: 9 },
