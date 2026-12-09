@@ -845,7 +845,7 @@ export default function Web3Integration() {
                             <tbody>
                               {v2Stakes.map((stake) => (
                                 <tr key={stake.index} className="border-b border-gray-700/30">
-                                  <td className="p-2">{parseFloat(stake.amount).toFixed(2)} QTM</td><td className="p-2">{getTierLabel(stake.tier)}</td><td className="p-2 text-purple-400">{stake.quantumState}</td><td className="p-2 text-yellow-400">{parseFloat(stake.pendingRewards).toFixed(4)} QTM</td><td className="p-2">{stake.startTime.toLocaleDateString()}</td><td className="p-2">{stake.active ? <span className="text-green-400">Active</span> : <span className="text-gray-400">Withdrawn</span>}</td>
+                                  <td className="p-2">{parseFloat(stake.amount).toFixed(2)} QTM</td><td className="p-2">{getTierLabel(stake.tier)}</td><td className="p-2 text-purple-400">{stake.quantumState}</td><td className="p-2 text-yellow-400">{stake.active ? `${parseFloat(stake.pendingRewards).toFixed(4)} QTM` : "—"}</td><td className="p-2">{stake.startTime.toLocaleDateString()}</td><td className="p-2">{stake.active ? <span className="text-green-400">Active</span> : <span className="text-gray-400">Withdrawn</span>}</td>
                                   <td className="p-2">{stake.active && <button onClick={() => requestV2Withdrawal(stake.index)} disabled={loading} className="text-blue-400 hover:text-blue-300 text-xs">Request Withdrawal</button>}{stake.active && <button onClick={() => executeV2Withdrawal(stake.index)} disabled={loading} className="block text-green-400 hover:text-green-300 text-xs">Execute Withdrawal</button>}</td>
                                 </tr>
                               ))}
