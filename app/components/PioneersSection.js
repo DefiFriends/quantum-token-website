@@ -58,16 +58,16 @@ export default function PioneersSection() {
   ]
 
   const leaderboardSample = [
-    { rank: 1, name: "BIG LESI", points: 136650, contributions: 34},
+    { rank: 1, name: "BIG LESI", points: 143650, contributions: 36},
     { rank: 2, name: "Crypt The Great", points: 80150, contributions: 11 },
     { rank: 3, name: "Silver", points: 61250, contributions: 9 },
     { rank: 4, name: "Smallriri", points: 57050, contributions: 5 },
-    { rank: 5, name: "Sagitta", points: 36500, contributions: 15 },
+    { rank: 5, name: "Sagitta", points: 47500, contributions: 18 },
     { rank: 6, name: "Adex_014", points: 33800, contributions: 21 },
     { rank: 7, name: "Radiant", points: 25500, contributions: 4 },
-    { rank: 8, name: "Jenn_w3", points: 20600, contributions: 9 },
-    { rank: 9, name: "Kimmy", points: 18400, contributions: 6 },
-    { rank: 10, name: "Dynamite", points: 17700, contributions: 11 },
+    { rank: 8, name: "Dynamite", points: 20700, contributions: 12 },
+    { rank: 9, name: "Jenn_w3", points: 20600, contributions: 9 },
+    { rank: 10, name: "Kimmy", points: 18400, contributions: 6 },
     { rank: 11, name: "Willi Jay", points: 13550, contributions: 2 },
     { rank: 12, name: "Malpsin", points: 10100, contributions: 2 },
     { rank: 13, name: "@Michealisreal", points: 8150, contributions: 5 },
@@ -137,7 +137,7 @@ export default function PioneersSection() {
             {[
               { label: "Total Allocation", value: "2.1B QTM", icon: "💎" },
               { label: "Active Pioneers", value: "32", icon: "👥" },
-              { label: "Total Points", value: "570850", icon: "⭐" },
+              { label: "Total Points", value: "591850", icon: "⭐" },
               { label: "Time Left", value: "Q4 2026", icon: "⏰" }
             ].map((stat, index) => (
               <motion.div
